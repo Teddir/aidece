@@ -1,0 +1,91 @@
+# ============================================
+# Root Level - Common Files
+# ============================================
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE - General
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+.fleet/
+
+# Logs
+*.log
+logs/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# ============================================
+# Backend (Spring Boot / Java / Maven)
+# ============================================
+
+# Maven
+backendfullstacktest/target/
+backendfullstacktest/.mvn/wrapper/maven-wrapper.jar
+!backendfullstacktest/**/src/main/**/target/
+!backendfullstacktest/**/src/test/**/target/
+
+# Build
+backendfullstacktest/build/
+!backendfullstacktest/**/src/main/**/build/
+!backendfullstacktest/**/src/test/**/build/
+
+# STS (Spring Tool Suite)
+backendfullstacktest/.apt_generated
+backendfullstacktest/.classpath
+backendfullstacktest/.factorypath
+backendfullstacktest/.project
+backendfullstacktest/.settings
+backendfullstacktest/.springBeans
+backendfullstacktest/.sts4-cache
+
+# IntelliJ IDEA
+backendfullstacktest/*.iws
+backendfullstacktest/*.iml
+backendfullstacktest/*.ipr
+
+# NetBeans
+backendfullstacktest/nbproject/private/
+backendfullstacktest/nbbuild/
+backendfullstacktest/dist/
+backendfullstacktest/nbdist/
+backendfullstacktest/.nb-gradle/
+
+# ============================================
+# Frontend (Nuxt / Node.js)
+# ============================================
+
+# Nuxt dev/build outputs
+frontend/.output
+frontend/.data
+frontend/.nuxt
+frontend/.nitro
+frontend/.cache
+frontend/dist
+
+# Node dependencies
+frontend/node_modules
+
+# ============================================
+# Documentation
+# ============================================
+
+# Help files (if auto-generated)
+backendfullstacktest/HELP.md
+
